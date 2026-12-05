@@ -78,10 +78,19 @@ Here are the technologies I use to build scalable web and mobile applications.
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-5736B5?style=flat&logo=n8n&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white)
 
 ---
+
+## 🚀 Featured Projects & Writing
+
+### 📝 [J-Stack – Developer Blog](https://j-stack.vercel.app)
+A personal tech blog where I share programming tutorials, technical insights, development experiences, and knowledge about modern web technologies.
+
+### 📱 [JStore – App Discovery Platform](https://play-jstore.vercel.app)
+A personal app discovery platform, independently developed and maintained by me. I publish my own web apps, PWAs, and games, allowing users to explore and play them directly in their browsers without downloading or installing anything. All apps and games are freely accessible.
+
+---
+
 
 <div align="center">
 
